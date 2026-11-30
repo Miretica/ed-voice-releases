@@ -2,11 +2,11 @@
 
 # ED Voice
 
-**Hear your Elite Dangerous comms, and know when you're in danger.** ED Voice reads the game's chat aloud while you fly: messages from other commanders, your wing and squadron, stations and NPCs, each with their own voice. It sounds the alarm when a ship turns hostile, and your ship's computer talks to you about jumps, the systems you arrive in, and its own condition. The voices run **locally on your PC**, so it works offline and nothing is sent anywhere.
+**Hear your Elite Dangerous comms, and know when you're in danger.** ED Voice reads the game's chat aloud while you fly: messages from other commanders, your wing and squadron, stations and NPCs, each with their own voice. It sounds the alarm when a ship turns hostile, and your ship's computer talks to you about jumps, the systems you arrive in, and its own condition. The voices run **locally on your PC**, so it works offline and your chat never leaves your computer.
 
 ### ⬇️ [Download the latest version](https://github.com/Miretica/ed-voice-releases/releases/latest)
 
-Download `EdVoiceApp-win-Setup.exe` from the latest release and run it.
+Download `EdVoiceApp-win-Setup.exe` from the latest release and run it. What's new in each version: [changelog](CHANGELOG.md).
 
 ---
 
@@ -15,6 +15,8 @@ Download `EdVoiceApp-win-Setup.exe` from the latest release and run it.
 ### Chat, read aloud
 - 🗣️ **Natural-sounding voices** (Kokoro) that run on your own computer: no cloud, no account.
 - 🎭 **A voice for every commander.** Commanders you chat with directly, or in wing and squadron chat, join your **Commanders** list and keep their own voice. Their messages go first, with a short radio tone, while other chat fades down.
+- 📻 **Radio sound:** stations, NPCs and other commanders sound like a radio transmission, each group a little different, while your ship's computer stays clean. *Off*, *Light* or *Immersive*.
+- 🎧 **Stereo:** voices are spread between left and right (your wing on the left, stations on the right, every pilot in a spot of their own), so several at once are easy to tell apart.
 - 🛰️ **NPCs in five groups** (stations, system, military, civilians, criminals), each pilot with a voice of its own. Repeated phrases such as "Docking request granted." play instantly.
 - 😄 **Understands chat:** `o7`, `CMDR`, numbers, times, contractions and emoticons (`:D` → "ha ha"). Danish and Norwegian messages are read with matching sounds.
 
@@ -34,6 +36,7 @@ Download `EdVoiceApp-win-Setup.exe` from the latest release and run it.
 - 👤 **Add a commander from their message** and pick their voice right there, with a preview and how to pronounce their name.
 - 📜 **Scroll up to read older messages** without the feed running away; a pill shows how many new ones came in, and whether any were warnings.
 - 🔇 Speech on or off, NPC messages on or off, volume, speed and text size.
+- 🔄 **Updates itself:** a new version downloads in the background and installs when you close ED Voice, never mid-flight.
 
 ## Requirements
 
@@ -55,9 +58,11 @@ ED Voice isn't code-signed yet, so Windows SmartScreen may warn about the instal
 
 ## Privacy
 
+The full notice: [PRIVACY.md](PRIVACY.md) (also in the app under **About → Privacy**).
+
 - ED Voice only **reads** the files that Elite Dangerous writes for third-party tools (the journal and `Status.json` in `Saved Games\Frontier Developments\Elite Dangerous`). It never changes them.
 - All speech is generated **on your PC**. Chat messages never leave your computer.
-- The app only uses the internet to download the voice model once, from the official [sherpa-onnx release on GitHub](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models). The installer may also download the .NET runtime from Microsoft.
+- The app uses the internet only to download the voice model once, from the official [sherpa-onnx release on GitHub](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models), and to check this page's releases for a new version when it starts (and download it). The check sends nothing about you or your game, and can be switched off in **Settings → Updates**. The installer may also download the .NET runtime from Microsoft.
 
 ## Uninstall
 
