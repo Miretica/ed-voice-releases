@@ -15,7 +15,7 @@ Download `EdVoiceApp-win-Setup.exe` from the latest release and run it. What's n
 ### Chat, read aloud
 - 🗣️ **Natural-sounding voices** (Kokoro) that run on your own computer: no cloud, no account.
 - 🎭 **A voice for every commander.** Commanders you chat with directly, or in wing and squadron chat, join your **Commanders** list and keep their own voice. Their messages go first, with a short radio tone, while other chat fades down.
-- 📻 **Radio sound:** stations, NPCs and other commanders sound like a radio transmission, each group a little different, while your ship's computer stays clean. *Off*, *Light* or *Immersive*.
+- 📻 **Radio sound:** stations, NPCs and other commanders sound like a radio transmission, each group a little different. *Off*, *Light* or *Immersive*. Your ship's computer has its own sound, an internal system rather than a radio: *Cockpit*, *Synthetic* or *Clean*.
 - 🎧 **Stereo:** voices are spread between left and right (your wing on the left, stations on the right, every pilot in a spot of their own), so several at once are easy to tell apart.
 - 🛰️ **NPCs in five groups** (stations, system, military, civilians, criminals), each pilot with a voice of its own. Repeated phrases such as "Docking request granted." play instantly.
 - 😄 **Understands chat:** `o7`, `CMDR`, numbers, times, contractions and emoticons (`:D` → "ha ha"). Danish and Norwegian messages are read with matching sounds.
@@ -28,7 +28,12 @@ Download `EdVoiceApp-win-Setup.exe` from the latest release and run it. What's n
 ### Your ship's computer
 - 👋 Greets you, announces **jumps** (with fuel-scooping and dangerous-star hints) and **reports each system** you arrive in: security, Power, state, conflicts and what to watch out for.
 - 🛡️ Reports its **condition**: *"Shields down!"*, overheating, *"Reboot complete"*, low fuel, and the threat level of signal sources you drop into.
-- 🧭 A cockpit-style **status bar**: your commander, ship, balance, system, Power and notoriety.
+- 📝 **Reports** after a fight (kills and rewards) and after docking (missions you can complete and the cargo they need, hull damage, low fuel), and a **reminder** before you leave without your mission cargo.
+- 🔭 **Exploration assistant:** valuable worlds, biological signals, finished surveys and maps, organic samples and high-gravity warnings, as much or as little as you like.
+- 🏠 **Home and carrier:** a warm welcome in your home system, with how its population has grown, and a captain's welcome when you arrive at your fleet carrier.
+- 🚀 **Shipyard:** welcomes you aboard when you change or buy a ship, with its jump range and cargo, and tells you when a transferred ship arrives.
+- 🤝 **Friends:** tells you when a friend comes online or goes offline, and about friend requests.
+- 🧭 A cockpit-style **status bar**: your commander, ship, balance, system, Power and notoriety, and your fleet carrier with its balance.
 
 ### The chat view
 - 💬 **Message cards in Elite style**, with a calm feed; warnings and attacks stand out in amber and red.
@@ -60,7 +65,7 @@ ED Voice isn't code-signed yet, so Windows SmartScreen may warn about the instal
 
 The full notice: [PRIVACY.md](PRIVACY.md) (also in the app under **About → Privacy**).
 
-- ED Voice only **reads** the files that Elite Dangerous writes for third-party tools (the journal and `Status.json` in `Saved Games\Frontier Developments\Elite Dangerous`). It never changes them.
+- ED Voice only **reads** the files that Elite Dangerous writes for third-party tools (the journal, `Status.json` and `Cargo.json` in `Saved Games\Frontier Developments\Elite Dangerous`). It never changes them.
 - All speech is generated **on your PC**. Chat messages never leave your computer.
 - The app uses the internet only to download the voice model once, from the official [sherpa-onnx release on GitHub](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models), and to check this page's releases for a new version when it starts (and download it). The check sends nothing about you or your game, and can be switched off in **Settings → Updates**. The installer may also download the .NET runtime from Microsoft.
 
