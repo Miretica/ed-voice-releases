@@ -3,6 +3,37 @@
 All notable changes to ED Voice for players are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+## [0.4.0] - 2026-12-05
+
+### Added
+- **Exploration assistant:** your ship tells you what your scans found, the moment you scan it: Earth-like, water and ammonia worlds and terraformable bodies, by their full type (*"Earth-like world: A 3. No discovery on record."*, *"Terraformable high metal content world: A 1."*), metal-rich worlds and class 2 gas giants, biological signals, how many bodies an unpopulated system has, finished surveys and surface maps with the kinds of life found, every organic sample you collect (*"Tussock Test: second sample collected."*), and a warning when you approach a body with high gravity, also one you scanned in an earlier session. Signs of life are announced even in a fight. Choose *Off*, *Minimal*, *Balanced* (the default) or *Detailed* in **Settings → My ship**.
+- **Combat report:** when a fight is over (you leave, or it has been quiet for 3 minutes), your ship says how many kills you made and what they earned: *"Combat report: 5 kills, 184,000 credits in bounties."* It adds your hull if it was hit.
+- **Docking report:** shortly after docking, your ship says what matters there: missions you can complete (also those accepted in an earlier session or before a crash), a damaged hull, and low fuel. If there's nothing to report, it stays silent.
+- **Mission cargo:** your ship checks your hold against your missions. After docking: *"Unload 96 Beer to complete a mission."*, *"Unload 60 Beer for a mission; it needs 36 more."* or *"A mission here still needs 96 Beer."* Before you leave with cargo still waiting: *"Mission cargo not loaded: 96 Beer."* For loads larger than your hold, it counts what is delivered, what is left, and at least how many trips remain. With many missions it stays one short sentence, and a card that isn't spoken lists each of them.
+- At the end of a plotted route of three or more jumps, the arrival report starts with *"Destination reached"*.
+- The combat and docking reports can be switched off in **Settings → My ship**.
+- **Home system:** set it in **Settings → My ship** (or with *Set current system*). Your ship says *"Heading home to …"* and welcomes you there with how its population has grown since your last visit, and only the warnings that matter.
+- **Fleet carrier:** dropping at your own carrier, your ship welcomes you as its captain (*"Welcome back, Captain. The … is honoured to receive you, Commander …"*), with a short *"Welcome back, Captain."* when you return while hauling.
+- **Friends:** your ship tells you when a friend comes online (*"Commander Test Pilot is online."*) or goes offline, and about friend requests. A quick relog says nothing. Switch it off in **Settings → My ship**.
+- **Shipyard:** swapping ships, your ship welcomes you aboard with its jump range and cargo (*"Welcome aboard the Test Lady. Jump range 27 light years, 256 tons of cargo."*), and mentions a damaged hull or a rebuy you can't cover. Buying a ship: *"Congratulations, Commander. Your new Adder is ready."* A ship you transferred: *"The Test Lady has arrived at Test Port."* Switch it off in **Settings → My ship**.
+- **Fleet carrier in the status bar:** its name, callsign and balance; hover for what's available, where it is and when the balance was read. A balance from before your current session is shown in italics with its date, since upkeep and trades change it unseen; opening carrier management updates it.
+- **Settings → My ship:** a ▷ button next to *My name spoken as* plays how your ship says your name.
+
+### Changed
+- **Your ship's computer has its own sound:** an internal cockpit system rather than a radio, warm and full with a faint metallic tint (*Cockpit*, the default). Choose *Synthetic* for a clearly artificial voice, or *Clean* for the voice as before, in **Settings → Speech and alarms → Ship computer**, with a ▷ preview. Its spoken alarms sound the same.
+- **The greeting tells you where you are** (*"You are docked at Test Port in your home system, Test System."*, *"… at your carrier, the Test Lady, …"*, *"You are on foot in …"*) and now comes once you are in the game, not during the loading screen.
+- The combat report also follows a fight with a single kill (*"Combat report: 1 kill, 185,000 credits in bounties."*), so you always hear what it paid.
+- The game's channel notices (*"Entered Channel: …"*) are no longer shown or read aloud. Switch them back on in **Settings → Appearance**.
+
+### Fixed
+- The status bar shows the right system after jumping aboard a fleet carrier.
+- Large numbers are read as one number: *"three hundred ninety nine thousand two hundred thirty credits"*, not *"three hundred ninety nine, two hundred thirty"*; billions are no longer read digit by digit.
+- Bounty amounts are read correctly on PCs that write numbers like 9.000.000.
+- Class II gas giants are shown as the game writes them; the voice still says *"class 2"*.
+- **My name spoken as** now changes only how your ship pronounces your name; the chat shows it as written.
+
 ## [0.3.0] - 2026-11-30
 
 ### Added
